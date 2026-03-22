@@ -1,0 +1,3 @@
+matplotlib
+
+(Tkinter is already built-in with Python)
